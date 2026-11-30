@@ -485,7 +485,7 @@
 * [Clooos/Home-Assistant-Mobile-First](https://github.com/Clooos/Home-Assistant-Mobile-First): A minimalist and user-friendly design, combined with an mobile first approach for the Home Assistant dashboard.
 * [BeardedTinker/Home-Assistant_Config](https://github.com/BeardedTinker/Home-Assistant_Config): BeardedTinker Home Assistant configuration. Feel free to browse, edit, tweak, improve, criticize and suggest.
 * [pinkywafer/Home-Assistant_Config](https://github.com/pinkywafer/Home-Assistant_Config): None
-* [CCOSTAN/Home-AssistantConfig](https://github.com/CCOSTAN/Home-AssistantConfig): :house: Home Assistant configuration & Documentation for my Smart House.  Write-ups, videos, part lists, and links throughout. Be sure to :star: it. Updated FREQUENTLY!
+* [CCOSTAN/Home-AssistantConfig](https://github.com/CCOSTAN/Home-AssistantConfig): Working Home Assistant configuration from Carlo Costanzo and the Bear Stone Smart Home. Explore the automations, dashboards, and hardware behind the vCloudInfo guides and YouTube walkthroughs.
 * [notoriousbdg/Home-AssistantConfig](https://github.com/notoriousbdg/Home-AssistantConfig): None
 * [xemle/home-gallery](https://github.com/xemle/home-gallery): Self-hosted open-source web gallery to view your photos and videos featuring mobile-friendly, tagging and AI powered image discovery
 * [lolouk44/homeassistant](https://github.com/lolouk44/homeassistant): My home-assistant.io config
@@ -1060,7 +1060,7 @@
 * [joshp23/ttrss-to-wallabag-v2](https://github.com/joshp23/ttrss-to-wallabag-v2): A Tiny Tiny RSS plugin to post to a Wallabg v2 instance
 * [basnijholt/tuitorial](https://github.com/basnijholt/tuitorial): Create beautiful terminal-based code tutorials with syntax highlighting and interactive navigation.
 * [oyvhov/Tunet](https://github.com/oyvhov/Tunet): Tunet Dashboard for Home Assistant with real-time cards, drag-and-drop layout, and an integrated Hass.io add-on.
-* [alexander-turner/TurnTrout.com](https://github.com/alexander-turner/TurnTrout.com): A blog on AI, personal development, and living a good life.
+* [AlexanderMattTurner/TurnTrout.com](https://github.com/AlexanderMattTurner/TurnTrout.com): A blog on AI, personal development, and living a good life.
 * [sidharthmohannair/Tutorial-ESP32-C3-Super-Mini](https://github.com/sidharthmohannair/Tutorial-ESP32-C3-Super-Mini): This tutorial provides a comprehensive guide on using the ESP32-C3 Super Mini, including board specifications, pinouts, getting start on Arduino IDE, and so on
 * [romasku/tuya-zigbee-switch](https://github.com/romasku/tuya-zigbee-switch): Feature-rich custom firmware for Telink/Silabs Zigbee switches, modules, sockets
 * [tvheadend/tvheadend](https://github.com/tvheadend/tvheadend): Tvheadend is the leading TV streaming server for Linux with ATSC, DVB-C/C2, DVB-S/S2, DVB-T/T2, IPTV, SAT>IP and unix pipe input sources

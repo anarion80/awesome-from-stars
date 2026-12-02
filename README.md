@@ -415,7 +415,7 @@
 * [glauth/glauth](https://github.com/glauth/glauth): A lightweight LDAP server for development, home use, or CI
 * [glzr-io/glazewm](https://github.com/glzr-io/glazewm): GlazeWM is a tiling window manager for macOS and Windows inspired by i3wm.
 * [gmr/glyphicons-sprite-generator](https://github.com/gmr/glyphicons-sprite-generator): The GLYPHICONS Sprite Generator allows you to change the size and colors of the Bootstap icons using the Free or Pro versions of GLYPHICONS.
-* [AlexxIT/go2rtc](https://github.com/AlexxIT/go2rtc): Ultimate camera streaming application
+* [AlexxIT/go2rtc](https://github.com/AlexxIT/go2rtc): Ultimate camera streaming application and universal low-latency media gateway
 * [kahing/goofys](https://github.com/kahing/goofys): a high-performance, POSIX-ish Amazon S3 file system written in Go
 * [time4tea/gopro-dashboard-overlay](https://github.com/time4tea/gopro-dashboard-overlay): Programs to process GoPro MP4 & Generic GPX/FIT files and create video dashboards & maps
 * [madelynnblue/goread](https://github.com/madelynnblue/goread): RSS reader in go on app engine; formerly goread.io
@@ -571,7 +571,7 @@
 * [NemesisRE/kiosk-mode](https://github.com/NemesisRE/kiosk-mode): 🙈 Hides the Home Assistant header and/or sidebar
 * [maykar/kiosk-mode](https://github.com/maykar/kiosk-mode): 🙈 Hides the Home Assistant header and/or sidebar
 * [jxlarrea/kiosk-satellite](https://github.com/jxlarrea/kiosk-satellite): Turn any Android device into a beautiful, dedicated Home Assistant kiosk. Purpose-built for Home Assistant from the ground up.
-* [KittenML/KittenTTS](https://github.com/KittenML/KittenTTS): Open-source State-of-the-art TTS model which runs on a CPU 😻 
+* [KittenML/KittenTTS](https://github.com/KittenML/KittenTTS): Open-source Frontier TTS and ASR 😻 
 * [snsten/Klein](https://github.com/snsten/Klein): Klein keyboard is a 36 keys, columnar staggered, split ergo keyboard
 * [braindefender/KLP-Lame-Keycaps](https://github.com/braindefender/KLP-Lame-Keycaps): Sculpted and curved keycaps for Kailh Choc and MX switches
 * [minusfive/knucklehead](https://github.com/minusfive/knucklehead): Mnemonic, macOS-optimized ergonomic columnar layout for corne-style 42 key split keyboards, designed to ease the transition from Apple ANSI keyboards.

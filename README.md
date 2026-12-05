@@ -825,7 +825,7 @@
 * [mrworf/plexupdate](https://github.com/mrworf/plexupdate): Plex Update script to simplify the life of Linux Plex Media Server users.
 * [damian-krychowski/plikshare](https://github.com/damian-krychowski/plikshare): PlikShare - Self-hosted file sharing platform with unlimited users, flexible storage options (local disk or S3), and secure external collaboration features. Own your data, control your infrastructure.
 * [opnsense/plugins](https://github.com/opnsense/plugins): OPNsense plugin collection
-* [plxnative/plx-native](https://github.com/plxnative/plx-native): Fast, unofficial Plex client for LG webOS TVs (Samsung Tizen in early alpha) — native 60 fps UI, 4K HEVC/Dolby Vision, no Chromium or WebView.
+* [plyn-tv/plyn](https://github.com/plyn-tv/plyn): Fast, unofficial Plex client for LG webOS TVs (Samsung Tizen in early alpha) — native 60 fps UI, 4K HEVC/Dolby Vision, no Chromium or WebView.
 * [mstojek/pms5003-logger](https://github.com/mstojek/pms5003-logger): Simple python script to control a PMS5003 sensor
 * [pocket-id/pocket-id](https://github.com/pocket-id/pocket-id): The most user-friendly OpenID Connect Certified™ and OAuth 2.0 provider that lets users sign in to your applications with passkeys.
 * [pocketbase/pocketbase](https://github.com/pocketbase/pocketbase): Open Source realtime backend in 1 file
@@ -881,7 +881,7 @@
 * [lukevella/rallly](https://github.com/lukevella/rallly): Rallly is an open-source scheduling and collaboration tool designed to make organizing events and meetings easier.
 * [frankbria/ralph-claude-code](https://github.com/frankbria/ralph-claude-code): Autonomous AI development loop for Claude Code with intelligent exit detection
 * [librats/rats-search](https://github.com/librats/rats-search): rats-search: BitTorrent P2P multi-platform search engine for Desktop and Web servers with integrated torrent client
-* [morluto/rea](https://github.com/morluto/rea): Reverse engineer anything with agents, from app behavior down to native binaries.
+* [morluto/rea](https://github.com/morluto/rea): Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/GkcryMnJDM
 * [serpent213/reactor-ca](https://github.com/serpent213/reactor-ca): Homelab/SOHO Certificate Authority with age encryption and deployment
 * [Readarr/Readarr](https://github.com/Readarr/Readarr): Book Manager and Automation (Sonarr for Ebooks)
 * [TandoorRecipes/recipes](https://github.com/TandoorRecipes/recipes): Application for managing recipes, planning meals, building shopping lists and much much more!

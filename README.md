@@ -189,7 +189,7 @@
 * [decaporg/decap-cms](https://github.com/decaporg/decap-cms): A Git-based CMS for static site generators (formerly Netlify CMS)
 * [sums001/Deepseek-API](https://github.com/sums001/Deepseek-API): Unofficial OpenAI-compatible proxy for the DeepSeek chat web interface. Lets you point existing OpenAI clients at DeepSeek chat through a standard /v1/chat/completions endpoint.
 * [esengine/DeepSeek-Reasonix](https://github.com/esengine/DeepSeek-Reasonix): A reliable coding agent for complex software engineering tasks.
-* [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor): DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.
+* [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor): DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info; Product for everyone: https://deeptutor.studio/.
 * [dehydrated-io/dehydrated](https://github.com/dehydrated-io/dehydrated): ACME client implemented as a simple shell-script – just add water
 * [dandavison/delta](https://github.com/dandavison/delta): A syntax-highlighting interface for git, diff, blame, and grep/ripgrep
 * [Doc-Steve/dendritic-design-with-flake-parts](https://github.com/Doc-Steve/dendritic-design-with-flake-parts): A guide on how to structure your Nix code with Flake Parts using the Dendritic Pattern

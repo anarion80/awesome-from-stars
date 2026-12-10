@@ -263,7 +263,7 @@
 * [RyanBalfanz/django-sendgrid](https://github.com/RyanBalfanz/django-sendgrid): SendGrid for Django
 * [django-ses/django-ses](https://github.com/django-ses/django-ses): A Django email backend for Amazon's Simple Email Service
 * [jqb/django-settings](https://github.com/jqb/django-settings): Application to keep simple settings in database. Based on the contenttype framework.
-* [django-commons/django-smart-selects](https://github.com/django-commons/django-smart-selects): chained and grouped selects for django forms
+* [django-commons/django-smart-selects](https://github.com/django-commons/django-smart-selects): chained and grouped selects for Django forms
 * [adieu/django-template-bootstrap](https://github.com/adieu/django-template-bootstrap): A django template based on twitter's bootstrap project.
 * [mattaustin/django-thummer](https://github.com/mattaustin/django-thummer): Generate webpage screenshots / capture a webpage as in image / show a thumbnail of a website in Django.
 * [jazzband/django-tinymce](https://github.com/jazzband/django-tinymce): TinyMCE integration for Django

@@ -65,6 +65,7 @@
 * [arthelokyo/astrowind](https://github.com/arthelokyo/astrowind): ⭕️ AstroWind: A free template using Astro v7 and Tailwind CSS v4. Astro starter theme.
 * [totaldebug/atomic-calendar-revive](https://github.com/totaldebug/atomic-calendar-revive): An advanced calendar card for Home Assistant Lovelace.
 * [SimpleHomelab/AtoMiC-ToolKit](https://github.com/SimpleHomelab/AtoMiC-ToolKit): AtoMiC Toolkit simplifies HTPC / Home Server setup and management on Ubuntu and Debian variants including Raspbian. It currently supports: Couchpotato, Deluged, Emby, FFmpeg, Headphones, Htpcmanager, Jackett, Kodi, Lazylibrarian, Madsonic, Mono, Mylar, Nzbget, Nzbhydra, NzbToMedia, Ombi, Plex, Plexpy, Pyload, qBittorrent, Radarr, Sabnzbd+, Sickgear, Sickrage, Sonarr, Subsonic, Transmission, Unrar, Watcher, and Webmin.
+* [stradichenko/audiobook.koplugin](https://github.com/stradichenko/audiobook.koplugin): A plugin to give TTS-capabilities to devices compatible with KOReader.
 * [macr0dev/Audiobooks.bundle](https://github.com/macr0dev/Audiobooks.bundle): Plex metadata scraper for Audiobooks
 * [goauthentik/authentik](https://github.com/goauthentik/authentik): The authentication glue you need.
 * [brokenscripts/authentik_traefik](https://github.com/brokenscripts/authentik_traefik): Authentik behind Traefik

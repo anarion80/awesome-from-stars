@@ -151,7 +151,7 @@
 * [yegors/co-atc](https://github.com/yegors/co-atc): Air traffic control simulator that leverages local SDRs for ADSB telemetry and VHF coms with optional "AI based capabilities"
 * [asweigart/codebreaker](https://github.com/asweigart/codebreaker): "Hacking Secret Ciphers with Python" programs
 * [sczhou/CodeFormer](https://github.com/sczhou/CodeFormer): [NeurIPS 2022] Towards Robust Blind Face Restoration with Codebook Lookup Transformer
-* [openai/codex](https://github.com/openai/codex): Lightweight coding agent that runs in your terminal
+* [openai/codex](https://github.com/openai/codex): Coding agent that runs in your terminal
 * [phil21/collectd](https://github.com/phil21/collectd): collection of various collectd plugins
 * [cbanack/comic-vine-scraper](https://github.com/cbanack/comic-vine-scraper): An add-on script for ComicRack that lets you copy details from Comic Vine into your comic books.
 * [maforget/ComicRackCE](https://github.com/maforget/ComicRackCE): A Community Edition for the legendary Comic Book Manager ComicRack. ComicRack is back from the dead.
@@ -300,6 +300,7 @@
 * [felipecrs/dotfiles](https://github.com/felipecrs/dotfiles): Bootstrap your Ubuntu in a single command!
 * [fredrikaverpil/dotfiles](https://github.com/fredrikaverpil/dotfiles): None
 * [mylinuxforwork/dotfiles](https://github.com/mylinuxforwork/dotfiles): The ML4W OS - Dotfiles for Hyprland - An advanced and full-featured configuration for the dynamic tiling window manager Hyprland. Ready to install for Arch Linux, Fedora and openSuse.
+* [omerxx/dotfiles](https://github.com/omerxx/dotfiles): My dotfiles synced from localhost and remote machines
 * [renemarc/dotfiles](https://github.com/renemarc/dotfiles): ~/. Cross-platform, cross-shell configuration files. ⚙️💻
 * [twpayne/dotfiles](https://github.com/twpayne/dotfiles): My dotfiles, managed with https://chezmoi.io.
 * [linkarzu/dotfiles-latest](https://github.com/linkarzu/dotfiles-latest): My most up to date dotfiles
@@ -380,7 +381,7 @@
 * [eric-pierce/freshapi](https://github.com/eric-pierce/freshapi): A FreshRSS / Google Reader API Plugin for Tiny-Tiny RSS
 * [blakeblackshear/frigate](https://github.com/blakeblackshear/frigate): NVR with realtime local object detection for IP cameras
 * [fastapi/full-stack-fastapi-template](https://github.com/fastapi/full-stack-fastapi-template): Full-stack web application template with FastAPI, React, SQLModel, PostgreSQL, Vite, Tailwind CSS, shadcn/ui, FastAPI Cloud, and Docker Compose.
-* [0x2E/fusion](https://github.com/0x2E/fusion): A lightweight, self-hosted friendly RSS reader
+* [0x2E/fusion](https://github.com/0x2E/fusion): Clean, distraction-free RSS reader you can self-host in seconds
 * [frangoteam/FUXA](https://github.com/frangoteam/FUXA): Web-based Process Visualization (SCADA/HMI/Dashboard) software
 * [FxEmbed/FxEmbed](https://github.com/FxEmbed/FxEmbed): Fix X/Twitter and Bluesky embeds! Use multiple images, videos, polls, translations and more on Discord, Telegram and others
 * [Phalcode/gamevault-app](https://github.com/Phalcode/gamevault-app): Frontend for the self-hosted gaming platform for drm-free games
@@ -1072,7 +1073,7 @@
 * [UI-Lovelace-Minimalist/UI](https://github.com/UI-Lovelace-Minimalist/UI): UI-Lovelace-Minimalist is a "theme" for HomeAssistant
 * [umami-software/umami](https://github.com/umami-software/umami): Umami is a privacy-first web and product analytics platform. Traffic, campaigns, behavior, conversions, and revenue in one place. No cookies, no surveillance, self-hosted or in the cloud.
 * [memstechtips/UnattendedWinstall](https://github.com/memstechtips/UnattendedWinstall): Personalized Unattended Answer Files that helps automatically debloat and customize Windows 10 & 11 during the installation process.
-* [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything): Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.
+* [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything): Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.
 * [UnicornTranscoder/UnicornTranscoder](https://github.com/UnicornTranscoder/UnicornTranscoder): Remote transcoder for Plex
 * [saik0/UnifiedPreference](https://github.com/saik0/UnifiedPreference): A convinience library for working with all versions of the Android Preference package from API v4 and up
 * [0x192/universal-android-debloater](https://github.com/0x192/universal-android-debloater): Cross-platform GUI written in Rust using ADB to debloat non-rooted android devices. Improve your privacy, the security and battery life of your device.

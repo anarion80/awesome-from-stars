@@ -170,9 +170,6 @@
     "EasyG0ing1/Migration": [
         "Other"
     ],
-    "Egonex-AI/Understand-Anything": [
-        "Other"
-    ],
     "EightDoor/siyuan": [
         "Other"
     ],
@@ -321,6 +318,9 @@
         "Other"
     ],
     "Kittyfisto/Tailviewer": [
+        "Other"
+    ],
+    "KnowifyLab/Understand-Anything": [
         "Other"
     ],
     "Koenkk/zigbee2mqtt": [
@@ -2520,6 +2520,9 @@
         "Other"
     ],
     "omerbsezer/Fast-Ansible": [
+        "Other"
+    ],
+    "omerxx/dotfiles": [
         "Other"
     ],
     "omniosorg/illumos-omnios": [

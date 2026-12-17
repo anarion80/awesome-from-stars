@@ -118,7 +118,7 @@
 * [t0mer/broadlinkmanager-docker](https://github.com/t0mer/broadlinkmanager-docker): Self-hosted web app and Home Assistant add-on to discover Broadlink devices and learn, send, save and convert IR/RF codes
 * [jimmerricks/bugs](https://github.com/jimmerricks/bugs): Opinionated ergonomic keyboards.
 * [alan2207/bulletproof-react](https://github.com/alan2207/bulletproof-react): 🛡️ ⚛️ A simple, scalable, and powerful architecture for building production ready React applications. 
-* [custom-cards/button-card](https://github.com/custom-cards/button-card): ❇️ Lovelace button-card for home assistant
+* [custom-cards/button-card](https://github.com/custom-cards/button-card): ❇️ Button card for your entities with a lot of configuration options
 * [crehmann/Buzzard](https://github.com/crehmann/Buzzard): Buzzard is a 40 keys ergonomic split keyboard
 * [e-tho/bzmenu](https://github.com/e-tho/bzmenu): Launcher-driven Bluetooth manager for Linux
 * [psdl76/caelestia-shell-installer](https://github.com/psdl76/caelestia-shell-installer): Unofficial Firefox WebApp manager for Hyprland with a Caelestia Shell-inspired interface
@@ -192,7 +192,7 @@
 * [esengine/DeepSeek-Reasonix](https://github.com/esengine/DeepSeek-Reasonix): A reliable coding agent for complex software engineering tasks.
 * [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor): DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info
 * [dehydrated-io/dehydrated](https://github.com/dehydrated-io/dehydrated): ACME client implemented as a simple shell-script – just add water
-* [dandavison/delta](https://github.com/dandavison/delta): A syntax-highlighting interface for git, diff, blame, and grep/ripgrep
+* [dandavison/delta](https://github.com/dandavison/delta): An interface for git, diff, blame, grep/ripgrep, and local code review
 * [Doc-Steve/dendritic-design-with-flake-parts](https://github.com/Doc-Steve/dendritic-design-with-flake-parts): A guide on how to structure your Nix code with Flake Parts using the Dendritic Pattern
 * [yunfachi/denix](https://github.com/yunfachi/denix): Extensible Nix library for creating scalable NixOS, Home Manager, and Nix-Darwin configurations with modules, hosts, and rices
 * [hrvach/deskhop](https://github.com/hrvach/deskhop): Fast Desktop Switching Device

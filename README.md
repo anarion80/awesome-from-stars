@@ -314,7 +314,7 @@
 * [muesli/duf](https://github.com/muesli/duf): Disk Usage/Free Utility - a better 'df' alternative
 * [sigoden/dufs](https://github.com/sigoden/dufs): A file server that supports static serving, uploading, searching, accessing control, webdav...
 * [humblemuzzu/dumbtv](https://github.com/humblemuzzu/dumbtv): Take the ads, tracking and clutter out of your Fire TV over ADB, no root. Every step can be undone. Comes with its own open-source home screen.
-* [duxlabs-dev/dux-shell](https://github.com/duxlabs-dev/dux-shell): Desktop shell for wayland compositors built with Quickshell & GO, optimized for niri, hyprland, sway, MangoWC, labwc, and MiracleWM.
+* [duxlabs-dev/dux-shell](https://github.com/duxlabs-dev/dux-shell): Desktop shell for wayland compositors built with Qt Quick & GO, optimized for niri, hyprland, sway, MangoWC, labwc, and MiracleWM.
 * [dwainscheeren/dwains-lovelace-dashboard](https://github.com/dwainscheeren/dwains-lovelace-dashboard): An fully auto generating Home Assistant UI dashboard for desktop, tablet and mobile by Dwains for desktop, tablet, mobile
 * [dyad-sh/dyad](https://github.com/dyad-sh/dyad): Local, open-source AI app builder for power users ✨ v0 / Lovable / Replit / Bolt alternative 🌟 Star if you like it!
 * [GitSquared/edex-ui](https://github.com/GitSquared/edex-ui): A cross-platform, customizable science fiction terminal emulator with advanced monitoring & touchscreen support.
@@ -716,7 +716,7 @@
 * [knoopx/nix](https://github.com/knoopx/nix): Niri + AGS based desktop environment on top of nixos
 * [nicolkrit999/nix](https://github.com/nicolkrit999/nix): Nix config. Support for x86 and arm pc, as well as macOS (nix-darwin) and servers/NAS, uses denix for simple enabling/disabling of modules, as well as many other features
 * [sonntag/nix](https://github.com/sonntag/nix): My personal nix flake
-* [AlexNabokikh/nix-config](https://github.com/AlexNabokikh/nix-config): NixOS, Nix-Darwin and home-manager configurations.
+* [AlexNabokikh/nix-config](https://github.com/AlexNabokikh/nix-config): My nix-darwin and home-manager configuration
 * [Tarow/nix-config](https://github.com/Tarow/nix-config): None
 * [notthebee/nix-config](https://github.com/notthebee/nix-config): Configuration files for my NixOS and nix-darwin machines. Moved to https://git.notthebe.ee/notthebee/nix-config
 * [oddlama/nix-config](https://github.com/oddlama/nix-config): ❄️ My nix config and dotfiles
@@ -731,7 +731,7 @@
 * [Frost-Phoenix/nixos-config](https://github.com/Frost-Phoenix/nixos-config): ❄️ NixOs / Hyprland rice with Home-Manager ❄️
 * [KFearsoff/NixOS-config](https://github.com/KFearsoff/NixOS-config): None
 * [dc-tec/nixos-config](https://github.com/dc-tec/nixos-config): NixOS Configuration Repository
-* [dustinlyons/nixos-config](https://github.com/dustinlyons/nixos-config): General purpose Nix starter template for macOS or NixOS w/ step-by-step instructions
+* [dustinlyons/nixos-config](https://github.com/dustinlyons/nixos-config): Agent-ready NixOS & macOS (nix-darwin) starter template: Nix Flakes, Home Manager, Homebrew, Wayland desktops, disko, and agenix with built-in AGENTS.md & skills
 * [JaKooLit/NixOS-Hyprland](https://github.com/JaKooLit/NixOS-Hyprland): To Automate Installation of Hyprland on NixOS using flakes. NOTE: Dot configs are not written in Nix.
 * [sioodmy/nixus](https://github.com/sioodmy/nixus): My NixOS configuration flake that moggs yours in term of eval times
 * [noctalia-dev/noctalia](https://github.com/noctalia-dev/noctalia): A sleek, customizable desktop shell crafted for Wayland.

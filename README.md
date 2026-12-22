@@ -759,7 +759,7 @@
 * [four-o-four/omniverse](https://github.com/four-o-four/omniverse): Omniverse - Automatic downloader for comic books (cbr, cbz, etc) in the tradition of Sickbeard. 
 * [uixmat/onborda](https://github.com/uixmat/onborda): An onboarding wizard flow / product tour for Next.js animated by framer motion
 * [OneUptime/oneuptime](https://github.com/OneUptime/oneuptime): Complete open-source monitoring and observability platform.
-* [ZSeven-W/op-studio](https://github.com/ZSeven-W/op-studio): The world's first open-source AI-native vector design tool and the first to feature concurrent Agent Teams. Design-as-Code. Turn prompts into UI directly on the live canvas. A modern alternative to Pencil.
+* [ZSeven-W/op-studio](https://github.com/ZSeven-W/op-studio): OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.
 * [open-pencil/open-pencil](https://github.com/open-pencil/open-pencil): AI-native design editor. Open-source Figma alternative.
 * [xitanggg/open-resume](https://github.com/xitanggg/open-resume): OpenResume is a powerful open-source resume builder and resume parser. https://open-resume.com/
 * [jaypyles/open-spots](https://github.com/jaypyles/open-spots): Open Spots is a fork of Spots that is designed to help organizations deliver real-time building availability data to staff, employees, customers, or students.
@@ -1072,6 +1072,7 @@
 * [seanboyce/ubiblio](https://github.com/seanboyce/ubiblio): A small web app to manage your personal library, designed for self-hosting
 * [UI-Lovelace-Minimalist/UI](https://github.com/UI-Lovelace-Minimalist/UI): UI-Lovelace-Minimalist is a "theme" for HomeAssistant
 * [umami-software/umami](https://github.com/umami-software/umami): Umami is a privacy-first web and product analytics platform. Traffic, campaigns, behavior, conversions, and revenue in one place. No cookies, no surveillance, self-hosted or in the cloud.
+* [unarr-hq/unarr](https://github.com/unarr-hq/unarr): Unarr is one small Rust binary that replaces Sonarr, Radarr, Prowlarr and Lidarr: the same APIs, the official web UIs
 * [memstechtips/UnattendedWinstall](https://github.com/memstechtips/UnattendedWinstall): Personalized Unattended Answer Files that helps automatically debloat and customize Windows 10 & 11 during the installation process.
 * [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything): Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.
 * [UnicornTranscoder/UnicornTranscoder](https://github.com/UnicornTranscoder/UnicornTranscoder): Remote transcoder for Plex

@@ -907,7 +907,7 @@
 * [RSS-Bridge/rss-bridge](https://github.com/RSS-Bridge/rss-bridge): The RSS feed for websites missing it
 * [DIYgod/RSSHub](https://github.com/DIYgod/RSSHub): 🧡 Everything is RSSible
 * [arakasi72/rtinst](https://github.com/arakasi72/rtinst): seedbox installation script for Ubuntu and Debian systems
-* [IgnisDa/ryot](https://github.com/IgnisDa/ryot): Roll your own tracker!
+* [ignisda/ryot](https://github.com/ignisda/ryot): Roll your own tracker!
 * [saber-notes/saber](https://github.com/saber-notes/saber): The cross-platform open-source app built for handwriting
 * [sablierapp/sablier](https://github.com/sablierapp/sablier): Start your containers on demand, shut them down automatically when there's no activity. Docker, Docker Swarm Mode, Podman, Kubernetes, Proxmox LXC, SystemD, AWS ECS and Nomad compatible.
 * [88lex/safire](https://github.com/88lex/safire): None

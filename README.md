@@ -1072,7 +1072,7 @@
 * [seanboyce/ubiblio](https://github.com/seanboyce/ubiblio): A small web app to manage your personal library, designed for self-hosting
 * [UI-Lovelace-Minimalist/UI](https://github.com/UI-Lovelace-Minimalist/UI): UI-Lovelace-Minimalist is a "theme" for HomeAssistant
 * [umami-software/umami](https://github.com/umami-software/umami): Umami is a privacy-first web and product analytics platform. Traffic, campaigns, behavior, conversions, and revenue in one place. No cookies, no surveillance, self-hosted or in the cloud.
-* [unarr-hq/unarr](https://github.com/unarr-hq/unarr): Unarr is one small Rust binary that replaces Sonarr, Radarr, Prowlarr and Lidarr: the same APIs, the official web UIs
+* [unarr-hq/unarr](https://github.com/unarr-hq/unarr): Sonarr, Radarr, Lidarr and Prowlarr together in one small Rust binary: the same APIs, the official web UIs
 * [memstechtips/UnattendedWinstall](https://github.com/memstechtips/UnattendedWinstall): Personalized Unattended Answer Files that helps automatically debloat and customize Windows 10 & 11 during the installation process.
 * [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything): Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.
 * [UnicornTranscoder/UnicornTranscoder](https://github.com/UnicornTranscoder/UnicornTranscoder): Remote transcoder for Plex

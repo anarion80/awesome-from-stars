@@ -123,7 +123,7 @@
 * [e-tho/bzmenu](https://github.com/e-tho/bzmenu): Launcher-driven Bluetooth manager for Linux
 * [psdl76/caelestia-shell-installer](https://github.com/psdl76/caelestia-shell-installer): Unofficial Firefox WebApp manager for Hyprland with a Caelestia Shell-inspired interface
 * [calcom/cal.diy](https://github.com/calcom/cal.diy): Scheduling infrastructure for absolutely everyone.
-* [crocodilestick/Calibre-Web-Automated](https://github.com/crocodilestick/Calibre-Web-Automated): Calibre-Web but Automated and with tons of New Features! Fully automate and simplify your eBook set up!
+* [crocodilestick/Calibre-Web-Automated](https://github.com/crocodilestick/Calibre-Web-Automated): Access your ebook library from anywhere on any device, be it phone, ereader, PC, it does it all. Fully automate and simplify your eBook set up!
 * [miroslavpejic85/call-me](https://github.com/miroslavpejic85/call-me): 📞 Open-source, self-hosted WebRTC click-to-call solution for websites. Add a video Call-Me button and let visitors instantly connect with your team through browser-based video communication. Ideal for customer support, sales, consultations, and remote assistance.
 * [caprover/caprover](https://github.com/caprover/caprover): Scalable PaaS (automated Docker+nginx) - aka Heroku on Steroids
 * [cardigann/cardigann](https://github.com/cardigann/cardigann): A proxy server for adding new indexers to Sonarr, SickRage and other media managers
@@ -148,7 +148,7 @@
 * [Cloudbox/Cloudbox](https://github.com/Cloudbox/Cloudbox): Ansible-based solution for rapidly deploying a Docker containerized cloud media server.
 * [cloudflare/cloudflared](https://github.com/cloudflare/cloudflared): Cloudflare Tunnel client
 * [l3uddz/cloudplow](https://github.com/l3uddz/cloudplow): Automatic rclone remote uploader, with support for multiple remote/folder pairings.  UnionFS Cleaner functionality: Deletion of UnionFS whiteout files  and their corresponding files on rclone remotes. Automatic remote syncer: Sync between different remotes via a Scaleway server instance, that is created and destroyed at every sync.
-* [yegors/co-atc](https://github.com/yegors/co-atc): Air traffic control simulator that leverages local SDRs for ADSB telemetry and VHF coms with optional "AI based capabilities"
+* [yegors/co-atc](https://github.com/yegors/co-atc): Air traffic station in one program: plug in an RTL-SDR, HackRF or Airspy and watch, hear and read the airspace around your airport.
 * [asweigart/codebreaker](https://github.com/asweigart/codebreaker): "Hacking Secret Ciphers with Python" programs
 * [sczhou/CodeFormer](https://github.com/sczhou/CodeFormer): [NeurIPS 2022] Towards Robust Blind Face Restoration with Codebook Lookup Transformer
 * [openai/codex](https://github.com/openai/codex): Coding agent that runs in your terminal
@@ -379,7 +379,7 @@
 * [plutov/formulosity](https://github.com/plutov/formulosity): Self-hosted Surveys as Code platform.
 * [ChurchApps/FreeShow](https://github.com/ChurchApps/FreeShow): FreeShow is a free and open-source, user-friendly presenter software.
 * [eric-pierce/freshapi](https://github.com/eric-pierce/freshapi): A FreshRSS / Google Reader API Plugin for Tiny-Tiny RSS
-* [blakeblackshear/frigate](https://github.com/blakeblackshear/frigate): NVR with realtime local object detection for IP cameras
+* [blakeblackshear/frigate](https://github.com/blakeblackshear/frigate): Network video recorder (NVR) with realtime local object detection for IP cameras
 * [fastapi/full-stack-fastapi-template](https://github.com/fastapi/full-stack-fastapi-template): Full-stack web application template with FastAPI, React, SQLModel, PostgreSQL, Vite, Tailwind CSS, shadcn/ui, FastAPI Cloud, and Docker Compose.
 * [0x2E/fusion](https://github.com/0x2E/fusion): Clean, distraction-free RSS reader you can self-host in seconds
 * [frangoteam/FUXA](https://github.com/frangoteam/FUXA): Web-based Process Visualization (SCADA/HMI/Dashboard) software
@@ -492,7 +492,7 @@
 * [lolouk44/homeassistant](https://github.com/lolouk44/homeassistant): My home-assistant.io config
 * [glasshome/homeassistant-addon](https://github.com/glasshome/homeassistant-addon): Alternative Dashboard App for Home Assistant
 * [Will-0f-D/Homeassistant-Example-Config](https://github.com/Will-0f-D/Homeassistant-Example-Config): Home Assistant - Example - Config
-* [bramstroker/homeassistant-powercalc](https://github.com/bramstroker/homeassistant-powercalc): Home Assistant Custom component to calculate estimated power consumption of lights and other appliances
+* [bramstroker/homeassistant-powercalc](https://github.com/bramstroker/homeassistant-powercalc): Track energy consumption and electricity costs without smart plugs. Create virtual power and energy sensors for lights, fans and appliances. Works with the Home Assistant Energy Dashboard.
 * [epoplavskis/homeassistant_salus](https://github.com/epoplavskis/homeassistant_salus): Home Assistant integration with Salus devices
 * [konradb3/homeassistant_salus](https://github.com/konradb3/homeassistant_salus): Home Assistant integration with Salus thermostates
 * [hay-kot/homebox](https://github.com/hay-kot/homebox): Homebox is the inventory and organization system built for the Home User
@@ -568,7 +568,6 @@
 * [INTI-CMNB/KiBot](https://github.com/INTI-CMNB/KiBot): KiCad automation utility
 * [torik42/kicad-to-ergogen](https://github.com/torik42/kicad-to-ergogen): None
 * [INTI-CMNB/kicad_auto](https://github.com/INTI-CMNB/kicad_auto): Docker image for KiCad automation scripts suitable for CI/CD
-* [SeniorMatt/kinoklip](https://github.com/SeniorMatt/kinoklip): Free, open-source video editor for Linux that works like DaVinci Resolve
 * [NemesisRE/kiosk-mode](https://github.com/NemesisRE/kiosk-mode): 🙈 Hides the Home Assistant header and/or sidebar
 * [maykar/kiosk-mode](https://github.com/maykar/kiosk-mode): 🙈 Hides the Home Assistant header and/or sidebar
 * [jxlarrea/kiosk-satellite](https://github.com/jxlarrea/kiosk-satellite): Turn any Android device into a beautiful, dedicated Home Assistant kiosk. Purpose-built for Home Assistant from the ground up.

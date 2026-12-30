@@ -557,7 +557,7 @@
 * [foostan/kbd](https://github.com/foostan/kbd): for building keyboard libraries
 * [keebio/Keebio-Parts.pretty](https://github.com/keebio/Keebio-Parts.pretty): Various KiCAD footprints for mechanical keyboard parts
 * [pentacent/keila](https://github.com/pentacent/keila): Open Source Newsletter Tool.
-* [rajnandan1/kener](https://github.com/rajnandan1/kener): Stunning status pages, batteries included!
+* [rajnandan1/kener](https://github.com/rajnandan1/kener): Stunning open source status pages, batteries included!
 * [sadekbaroudi/keyboard-guides](https://github.com/sadekbaroudi/keyboard-guides): None
 * [keycloak/keycloak](https://github.com/keycloak/keycloak): Open Source Identity and Access Management For Modern Applications and Services
 * [caksoylar/keymap-drawer](https://github.com/caksoylar/keymap-drawer): Visualize keymaps that use advanced features like hold-taps and combos, with automatic parsing

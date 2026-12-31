@@ -1922,6 +1922,9 @@
     "joestump/django-ajax": [
         "Other"
     ],
+    "jomjol/AI-on-the-edge-device": [
+        "Other"
+    ],
     "jonhadfield/awesome-standard-notes": [
         "Other"
     ],
@@ -2342,7 +2345,7 @@
     "mmistakes/minimal-mistakes": [
         "Other"
     ],
-    "mnfst/llm-gateway": [
+    "mnfst/manifest": [
         "Other"
     ],
     "mobolic/facebook-sdk": [

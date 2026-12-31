@@ -29,6 +29,7 @@
 * [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE): There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. 
 * [uno-forge-hub/agency-landing-page-Astrojs](https://github.com/uno-forge-hub/agency-landing-page-Astrojs): A simple agency landing page made with astrojs and tailwindcss
 * [hubertlepicki/agile](https://github.com/hubertlepicki/agile): Makes your AI agent think and act like the 2000s agile developer. TDD, simplicity, embrace change, domain language.
+* [jomjol/AI-on-the-edge-device](https://github.com/jomjol/AI-on-the-edge-device): Easy to use device for connecting "old" measuring units (water, power, gas, ...) to the digital world
 * [airsonic/airsonic](https://github.com/airsonic/airsonic):  :satellite: :cloud: :notes:Airsonic, a Free and Open Source community driven media server (fork of Subsonic and Libresonic)
 * [lspahija/AIUI](https://github.com/lspahija/AIUI): AIUI is a platform enabling seamless two-way verbal communication with AI.
 * [nielsfaber/alarmo](https://github.com/nielsfaber/alarmo): Easy to use alarm system integration for Home Assistant
@@ -611,7 +612,6 @@
 * [timothystewart6/littlelink-server](https://github.com/timothystewart6/littlelink-server): A lightweight, open source, stateless, and self-hosted alternative to linktree in a Docker container!
 * [getumbrel/llama-gpt](https://github.com/getumbrel/llama-gpt): A self-hosted, offline, ChatGPT-like chatbot. Powered by Llama 2. 100% private, with no data leaving your device. New: Code Llama support!
 * [numtide/llm-agents.nix](https://github.com/numtide/llm-agents.nix): Nix packages for AI coding agents and development tools. Automatically updated daily.
-* [mnfst/llm-gateway](https://github.com/mnfst/llm-gateway): Open Source LLM Gateway 🦚
 * [lobehub/lobehub](https://github.com/lobehub/lobehub): 🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.
 * [localsend/localsend](https://github.com/localsend/localsend): An open-source cross-platform alternative to AirDrop
 * [rospogrigio/localtuya](https://github.com/rospogrigio/localtuya): local handling for Tuya devices
@@ -632,6 +632,7 @@
 * [mainsail-crew/mainsail](https://github.com/mainsail-crew/mainsail): Mainsail is the popular web interface for managing and controlling 3D printers with Klipper.
 * [vimichael/make-windows-pretty](https://github.com/vimichael/make-windows-pretty): Some tools I used for making Windows 11 look nice.
 * [krateng/maloja](https://github.com/krateng/maloja): Self-hosted music scrobble database to create personal listening statistics and charts
+* [mnfst/manifest](https://github.com/mnfst/manifest): Manifest: open-source LLM gateway for AI agents and apps 🦚
 * [manticoresoftware/manticoresearch](https://github.com/manticoresoftware/manticoresearch): Open-source search database for full-text, vector, and hybrid search with real-time indexing and SQL.
 * [diogovalentte/mantium](https://github.com/diogovalentte/mantium): Mantium is a self-hosted cross-site manga tracker. It can track manga from source sites like Manga Plus, Mangadex, ComicK, etc.
 * [godofredoninja/Mapache](https://github.com/godofredoninja/Mapache): You can use the theme Mapache for ghost in: Blog - Magazine - Landing page - Personal page -  Photographers. and in many other things

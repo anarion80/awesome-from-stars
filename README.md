@@ -340,7 +340,7 @@
 * [evershopcommerce/evershop](https://github.com/evershopcommerce/evershop): 🛍️ Typescript E-commerce Platform
 * [varbhat/exatorrent](https://github.com/varbhat/exatorrent): 🧲 Easy to Use Torrent Client. Can be hosted in Cloud. Files can be streamed in Browser/Media Player.
 * [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw): Virtual whiteboard for sketching hand-drawn like diagrams
-* [hasaneyldrm/exercises-dataset](https://github.com/hasaneyldrm/exercises-dataset): 1,324-exercise fitness dataset — animation GIFs, 180×180 thumbnails, muscle-group & equipment data, and step-by-step instructions in 6 languages. The exercise data layer behind the LogPress app.
+* [hasaneyldrm/exercises-dataset](https://github.com/hasaneyldrm/exercises-dataset): Open fitness exercise dataset with 849+ 3D MP4 animations, WebP posters, muscle-group and equipment metadata, and step-by-step instructions in 13 languages. Powered by MoveKit; the data layer behind LogPress.
 * [ukdtom/ExportTools.bundle](https://github.com/ukdtom/ExportTools.bundle): Export tools for Plex
 * [eza-community/eza](https://github.com/eza-community/eza): A modern alternative to ls
 * [playerkk/face-py-faster-rcnn](https://github.com/playerkk/face-py-faster-rcnn): Face Detection with the Faster R-CNN
@@ -632,7 +632,7 @@
 * [mainsail-crew/mainsail](https://github.com/mainsail-crew/mainsail): Mainsail is the popular web interface for managing and controlling 3D printers with Klipper.
 * [vimichael/make-windows-pretty](https://github.com/vimichael/make-windows-pretty): Some tools I used for making Windows 11 look nice.
 * [krateng/maloja](https://github.com/krateng/maloja): Self-hosted music scrobble database to create personal listening statistics and charts
-* [mnfst/manifest](https://github.com/mnfst/manifest): Manifest: open-source LLM gateway for AI agents and apps 🦚
+* [mnfst/manifest](https://github.com/mnfst/manifest): Open-source LLM gateway 🦚
 * [manticoresoftware/manticoresearch](https://github.com/manticoresoftware/manticoresearch): Open-source search database for full-text, vector, and hybrid search with real-time indexing and SQL.
 * [diogovalentte/mantium](https://github.com/diogovalentte/mantium): Mantium is a self-hosted cross-site manga tracker. It can track manga from source sites like Manga Plus, Mangadex, ComicK, etc.
 * [godofredoninja/Mapache](https://github.com/godofredoninja/Mapache): You can use the theme Mapache for ghost in: Blog - Magazine - Landing page - Personal page -  Photographers. and in many other things
@@ -796,7 +796,7 @@
 * [storytold/photocraft](https://github.com/storytold/photocraft): PhotoCraft: An open-source photo editor written from scratch in pure Rust
 * [SmilyOrg/photofield](https://github.com/SmilyOrg/photofield):  A self-hosted non-invasive single-binary photo gallery with a focus on speed and simplicity.
 * [photoview/photoview](https://github.com/photoview/photoview): Photo gallery for self-hosted personal servers
-* [FabianBeiner/PHP-IMDB-Grabber](https://github.com/FabianBeiner/PHP-IMDB-Grabber): This PHP library enables you to scrape data from IMDB.com.
+* [FabianBeiner/PHP-IMDB-Grabber](https://github.com/FabianBeiner/PHP-IMDB-Grabber): PHP library for fetching movie and show data from IMDb.
 * [mtlynch/picoshare](https://github.com/mtlynch/picoshare): MOVED: https://codefloe.com/mtlynch/picoshare
 * [pinax/pinax-announcements](https://github.com/pinax/pinax-announcements): a site-wide announcement reusable app for Django
 * [pinax/pinax-notifications](https://github.com/pinax/pinax-notifications): user notification management for the Django web framework
@@ -907,6 +907,7 @@
 * [RSS-Bridge/rss-bridge](https://github.com/RSS-Bridge/rss-bridge): The RSS feed for websites missing it
 * [DIYgod/RSSHub](https://github.com/DIYgod/RSSHub): 🧡 Everything is RSSible
 * [arakasi72/rtinst](https://github.com/arakasi72/rtinst): seedbox installation script for Ubuntu and Debian systems
+* [AIEconomist/rustata](https://github.com/AIEconomist/rustata): Runs Stata do-files without Stata. A clean-room engine in Rust, with a desktop app, a command line and a browser version.
 * [ignisda/ryot](https://github.com/ignisda/ryot): Roll your own tracker!
 * [saber-notes/saber](https://github.com/saber-notes/saber): The cross-platform open-source app built for handwriting
 * [sablierapp/sablier](https://github.com/sablierapp/sablier): Start your containers on demand, shut them down automatically when there's no activity. Docker, Docker Swarm Mode, Podman, Kubernetes, Proxmox LXC, SystemD, AWS ECS and Nomad compatible.
@@ -1044,6 +1045,7 @@
 * [themepark-dev/theme.park](https://github.com/themepark-dev/theme.park): A collection of themes/skins for 50 selfhosted apps!
 * [Taro-Hayashi/THQWGD001](https://github.com/Taro-Hayashi/THQWGD001): None
 * [f0nzie/tikz_favorites](https://github.com/f0nzie/tikz_favorites): collection of favorite TikZ graphics
+* [dkaraush/tinyasr](https://github.com/dkaraush/tinyasr): Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (WebAssembly).
 * [tinyauthapp/tinyauth](https://github.com/tinyauthapp/tinyauth): The tiniest OpenID Certified™ authorization and authentication server you have ever seen.
 * [ToolJet/ToolJet](https://github.com/ToolJet/ToolJet): Open-source foundation of ToolJet AI - the enterprise app generation platform for internal tools, dashboards, business applications, workflows and AI agents. Build visually, from a prompt, or from Claude Code, Codex and Cursor over MCP 🚀
 * [richardelling/tools](https://github.com/richardelling/tools): tools for storage servers

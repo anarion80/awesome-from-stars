@@ -114,6 +114,7 @@
 * [boto/boto](https://github.com/boto/boto): For the latest version of boto, see https://github.com/boto/boto3 -- Python interface to Amazon Web Services
 * [boto/boto3](https://github.com/boto/boto3): AWS SDK for Python (Boto3)
 * [sushaantu/boxento](https://github.com/sushaantu/boxento): Open-source customizable start page 
+* [poteto/brainmaxxing](https://github.com/poteto/brainmaxxing): stupid simple persistent memory and skill improvement
 * [afternoonlabs/BreezeKeyboard](https://github.com/afternoonlabs/BreezeKeyboard): Breeze is a split mechanical keyboard with a column-staggered layout. With a focus on productivity, Breeze features a full 6x4 alphanumeric layout, arrow keys, and an extra 6 key cluster for typing and coding.
 * [briefercloud/briefer](https://github.com/briefercloud/briefer): Dashboards and notebooks in a single place. Create powerful and flexible dashboards using code, or build beautiful Notion-like notebooks and share them with your team.
 * [t0mer/broadlinkmanager-docker](https://github.com/t0mer/broadlinkmanager-docker): Self-hosted web app and Home Assistant add-on to discover Broadlink devices and learn, send, save and convert IR/RF codes
